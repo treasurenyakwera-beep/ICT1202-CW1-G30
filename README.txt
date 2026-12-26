@@ -37,5 +37,5 @@ Group members:
 8. Yiga Hassan - VU-BBC-2607-4931-DAY - Role: Tester (row 7)
 9. Samba Nicholas - VU-BSF-2607-2149-DAY - Role: Reviewer (row 8)
 10. Adrian Kaboole Elisha - VU-BCD-2607-0073-DAY - Role: Coder
-11. Nyakwera Treasure - VU-BCD-2607-1249-DAY - Role: Documentation (row 9)
+11. Nyakwera Treasure Esther - VU-BCD-2607-1249-DAY - Role: Documentation (row 9)
 12. Mohammed Kasumba - VU-BBC-2607-4001-DAY - Role: Repository checker (verify row 3)
