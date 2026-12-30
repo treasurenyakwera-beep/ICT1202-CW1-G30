@@ -6,7 +6,7 @@
 **University:** Victoria University  
 **Module:** ICT1202 – Programming Fundamentals  
 **Group:** 30  
-**Case:** 35, Version E  
+**Case:** 35,Version E  
 **Role:** Documenter
 
 ---
